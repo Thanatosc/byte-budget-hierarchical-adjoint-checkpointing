@@ -1,0 +1,34 @@
+{
+  "title": "Byte-budget hierarchical adjoint checkpointing: reproducibility software",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "creators": [
+    {
+      "name": "Cai, Siyu",
+      "orcid": "0009-0003-3716-0008",
+      "affiliation": "School of Computing and Artificial Intelligence, Southwest Jiaotong University"
+    }
+  ],
+  "license": "mit-license",
+  "access_right": "open",
+  "description": "Python implementation of Byte-HRevolve-Cost, a nested integer-byte checkpoint planner using propagation and codec costs from one independent calibration. Includes the shared versioned decoded cache, actual-byte guarded local fallback, four-core Windows affinity helper, static-gradient benchmarks and controlled dual-sided eight-shot 3D acoustic FWI drivers. Documentation, dependencies, examples and third-party notices are included. Author source is MIT; geological inputs retain their source attribution and license. The companion dataset reports both successful and failed numerical checks.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Thanatosc/byte-budget-hierarchical-adjoint-checkpointing/tree/v1.1.0",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24749228",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ],
+  "keywords": [
+    "adjoint checkpointing",
+    "full-waveform inversion",
+    "byte budgets",
+    "hierarchical scheduling",
+    "error-bounded compression"
+  ]
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+title: "Byte-budget hierarchical adjoint checkpointing: reproducibility software"
+type: software
+authors:
+  - family-names: Cai
+    given-names: Siyu
+    orcid: "https://orcid.org/0009-0003-3716-0008"
+version: 1.1.0
+license: MIT
+doi: "10.5281/zenodo.24749227"
+repository-code: "https://github.com/Thanatosc/byte-budget-hierarchical-adjoint-checkpointing"
+url: "https://doi.org/10.5281/zenodo.24749227"
+date-released: "2026-12-02"

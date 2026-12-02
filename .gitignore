@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+cache/*
+tmp/*
+results/*
+logs/*
+references/*
+data/*
+src/.devito_jit/
+.venv/
+.env
+*.dll
